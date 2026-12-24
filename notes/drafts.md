@@ -91,3 +91,11 @@ adding "rattling" before "2016 LG" for extra character (pushed the line to
 em-dash was kept over a comma because the pause makes "call it rent, not
 broken" land as a verdict. No further change: pass-1 line is final at
 158/160 characters.
+
+### Pass 3 — validation tightening, line unchanged
+
+Re-checked the final line against the brief once more and left the wording
+untouched at 158/160 characters. Instead, `main.py` now also asserts the
+line is non-empty with no leading/trailing spaces and no quotation marks
+wrapping the whole line, and the README's Run section documents those
+checks. This guards the brief's format rules without risking the punchline.

@@ -16,6 +16,8 @@ LINE = (
 def main() -> None:
     assert "\n" not in LINE and "\r" not in LINE, "entry must be one line"
     assert len(LINE) <= 160, f"entry is {len(LINE)} chars, limit is 160"
+    assert LINE.strip() == LINE and LINE, "entry must be non-empty, no edge spaces"
+    assert not (LINE[0] in "\"'" and LINE[-1] in "\"'"), "no wrapping quotes"
 
     try:
         os.makedirs("/output", exist_ok=True)

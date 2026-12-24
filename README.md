@@ -26,8 +26,9 @@ python3 main.py
 ```
 
 It prints the line and writes it to `/output/entry.txt` (falling back to
-`output/entry.txt` if `/output` is not writable), asserting one line and
-at most 160 characters.
+`output/entry.txt` if `/output` is not writable), asserting one line, at
+most 160 characters, no leading/trailing spaces, and no quotation marks
+wrapping the whole line.
 
 ## License
 
